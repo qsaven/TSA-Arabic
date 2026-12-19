@@ -37,7 +37,8 @@
       "pakFileName": "ProjectT-Windows_P.pak",
       "manifestUrl": "https://raw.githubusercontent.com/qsaven/TSA-Arabic/main/update/version.json",
       "coverUrl": "https://raw.githubusercontent.com/qsaven/TSA-Arabic/main/covers/kingsroad.png",
-      "version": "1.3.0"
+      "version": "2.1.0",
+      "changelog": "تعريب محتوى التحديث الجديد للعبة كامل: أكثر من 30 ألف نص جديد (الموسم الرابع، المتجر، الحوارات والمهام الجديدة، المهارات والأسلحة، الإنجازات والشروحات)، وتحديث النصوص اللي تغيّرت في اللعبة."
     },
     {
       "id": "palworld",

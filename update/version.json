@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "2.1.0",
   "updateBaseUrl": "https://raw.githubusercontent.com/qsaven/TSA-Arabic/main/update/",
-  "installerDownloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v1.3.3-launcher/TSA-Arabic-Launcher.exe",
+  "installerDownloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v3.0.0-launcher/TSA-Arabic-Launcher.exe",
   "minInstallerVersion": "1.3.0",
-  "changelog": "TSA Launcher v1.3.0 - Kingsroad, Palworld, Crimson Desert, Big Ambitions"
+  "changelog": "تعريب محتوى التحديث الجديد للعبة كامل: أكثر من 30 ألف نص جديد (الموسم الرابع، المتجر، الحوارات والمهام الجديدة، المهارات والأسلحة، الإنجازات والشروحات)، وتحديث النصوص اللي تغيّرت في اللعبة."
 }
