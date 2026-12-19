@@ -1,7 +1,7 @@
 {
   "version": "3",
-  "launcherVersion": "2.0.1",
-  "launcherDownloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v2.0.1-launcher/TSA-Arabic-Launcher.exe",
+  "launcherVersion": "3.0.0",
+  "launcherDownloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v3.0.0-launcher/TSA-Arabic-Launcher.exe",
   "notes": "Any game in this list appears in the launcher. Add an object to publish. Delete it or set enabled=false to hide. New games default to update/{id}/manifest.json on GitHub.",
   "games": [
     {
