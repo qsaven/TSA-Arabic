@@ -1,0 +1,82 @@
+﻿{
+    "id":  "cities-skylines-2",
+    "name":  "Cities: Skylines II Arabic",
+    "version":  "1.0.0",
+    "game":  "Cities: Skylines II",
+    "updateBaseUrl":  "https://raw.githubusercontent.com/qsaven/TSA-Arabic/main/update/cities-skylines-2/files/",
+    "files":  [
+                  {
+                      "file":  "TSAArabic/0Harmony.dll",
+                      "install_to":  "TSAArabic/0Harmony.dll",
+                      "size_bytes":  931840,
+                      "sha256":  "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7"
+                  },
+                  {
+                      "file":  "TSAArabic/LICENSES.txt",
+                      "install_to":  "TSAArabic/LICENSES.txt",
+                      "size_bytes":  5428,
+                      "sha256":  "92ccc3aa516f70948a01f3eb40b4a6ad9a1b01d5ff62422484ebc95b2b92807f"
+                  },
+                  {
+                      "file":  "TSAArabic/TSAArabic.dll",
+                      "install_to":  "TSAArabic/TSAArabic.dll",
+                      "size_bytes":  29184,
+                      "sha256":  "2b3915c5966a025f33364a9505ee78df123e787cb5929472d4375ce1448a76c6"
+                  },
+                  {
+                      "file":  "TSAArabic/TSAArabic_win_x86_64.dll",
+                      "install_to":  "TSAArabic/TSAArabic_win_x86_64.dll",
+                      "size_bytes":  2048,
+                      "sha256":  "fe772674704c06e439b56f015d244666efc6e81ab882809f4002d570a585f6e2"
+                  },
+                  {
+                      "file":  "TSAArabic/ar-SA.csv",
+                      "install_to":  "TSAArabic/ar-SA.csv",
+                      "size_bytes":  2732118,
+                      "sha256":  "5aa0f89e1a44b211509275ac5360c5245ba8db73a60e7cc8057d131159c69daa"
+                  },
+                  {
+                      "file":  "TSAArabic/fonts/TSAArabic-Bold.ttf",
+                      "install_to":  "TSAArabic/fonts/TSAArabic-Bold.ttf",
+                      "size_bytes":  185388,
+                      "sha256":  "b6024be237a273e73aa37f34931e0e7ad6aa739750147c5250807ef58c435d64"
+                  },
+                  {
+                      "file":  "TSAArabic/fonts/TSAArabic.ttf",
+                      "install_to":  "TSAArabic/fonts/TSAArabic.ttf",
+                      "size_bytes":  184984,
+                      "sha256":  "231fab3d4fdd64ddbd58ad4a552837c0700e45fde6c055ce079d97494c46ae75"
+                  },
+                  {
+                      "file":  "TSAArabic/rtl-mode.txt",
+                      "install_to":  "TSAArabic/rtl-mode.txt",
+                      "size_bytes":  4,
+                      "sha256":  "832d9de2598011ce2700ba92df7db934f9484d419a9db5c99214dc0ca2350376"
+                  },
+                  {
+                      "file":  "TSAArabic/rtl.css",
+                      "install_to":  "TSAArabic/rtl.css",
+                      "size_bytes":  118535,
+                      "sha256":  "090ddcc3ec42994d0f16228f7cdbac3c2bc2b6b4ea33f49dac73fd3ad2629dc8"
+                  },
+                  {
+                      "file":  "TSAArabic/rtl.js",
+                      "install_to":  "TSAArabic/rtl.js",
+                      "size_bytes":  1754,
+                      "sha256":  "c9d54af4ffdc323493098bab5956adcd4c3b1420c7f6757238d1a9fdec18151b"
+                  }
+              ],
+    "remove_on_install":  [
+
+                          ],
+    "notes":  [
+                  "الإصدار الأول: تعريب سيتيز سكايلاينز 2 بالكامل، وخط عربي، ودعم RTL."
+              ],
+    "settings_on_uninstall":  {
+                                  "file":  "%LOCALLOW%/Colossal Order/Cities Skylines II/launcher-settings.json",
+                                  "section":  "system",
+                                  "key":  "language",
+                                  "from":  "ar-SA",
+                                  "to":  "en-US"
+                              }
+}

@@ -1,10 +1,10 @@
-{
-  "version": "3.0.1",
-  "channel": "stable",
-  "downloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v3.0.1-launcher/TSA-Arabic-Launcher.exe",
-  "rawDownloadUrl": "https://github.com/qsaven/TSA-Arabic/releases/download/v3.0.1-launcher/TSA-Arabic-Launcher.exe",
-  "changelog": "إصلاح التحديث التلقائي للانشر: كان التحديث يرجّع نفس النسخة بدون ما يركّب الجديدة. الحين ينتظر اللانشر القديم يقفل ويركّب النسخة الجديدة. (لو عندك 2.0.1 أو 3.0.0 نزّل 3.0.1 مرة وحدة يدوياً.)",
-  "minVersion": "1.3.0",
-  "sha256": "b63aaf4b11f75a214b694fa27b59bd2d99506eda76480c0d38f6c4818c170f6e",
-  "sizeBytes": 89925181
+﻿{
+    "version":  "3.1.0",
+    "channel":  "stable",
+    "downloadUrl":  "https://github.com/qsaven/TSA-Arabic/releases/download/v3.1.0-launcher/TSA-Arabic-Launcher.exe",
+    "rawDownloadUrl":  "https://github.com/qsaven/TSA-Arabic/releases/download/v3.1.0-launcher/TSA-Arabic-Launcher.exe",
+    "changelog":  "تعريب سيتيز سكايلاينز 2 صار يتركّب من اللانشر (تبويب الألعاب). وإصلاح: إزالة التعريب ترجع اللغة للإنجليزي تلقائياً. الحين اللانشر يدعم التركيب في مجلد المودات تحت AppData.",
+    "minVersion":  "1.3.0",
+    "sha256":  "2d23f129fd396870cb900d6f2b14255fd8cbf7db17b10b79ff0fe4ffff0dd366",
+    "sizeBytes":  90120873
 }
